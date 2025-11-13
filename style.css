@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f8fc;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  resize: none;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  margin: 10px auto;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+#emotionResult {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f1f1f1;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 8px;
+}
+.chart-container {
+  width: 90%;
+  max-width: 500px;
+  margin: 30px auto 10px;
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.chart-container h3 {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 5px;
+}
+
+#emotionChart {
+  width: 100%;
+  height: 150px !important;
+}
+.recommendation-box {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f3f7ff;
+  font-size: 0.9rem;
+  color: #333;
+  text-align: center;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}
+
+.recommendation-box strong {
+  color: #4D96FF;
+}
